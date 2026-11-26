@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This project has moved.** It is now the `partner-research` skill in [ai-ecosystem-partnerships](https://github.com/varunk130/ai-ecosystem-partnerships), which covers the full partner cycle: research, scoring and tiering, co-sell account mapping, attribution, and a one-page executive report. This repository is archived and read-only.
+
 <div align="center">
 
 <img src="assets/hero.svg" alt="AI Partner Ecosystem Analysis — Scan any company's site, extract customers, metrics, positioning, output 1-slide PPTX" width="100%"/>
